@@ -29,3 +29,8 @@ python3 -m http.server
 Textures and night sky lighting in the Blender scene come from [Poly Haven](https://polyhaven.com) (CC0). The scene and the code were written with Claude Code.
 
 MIT
+
+## More places
+
+- [Yokocho](https://github.com/nishida-s-08/yokocho): type your name and every shop in a back alley is named after you
+- [Seaside Local](https://github.com/nishida-s-08/seaside-local): a focus timer that is one stop on a train by the sea
