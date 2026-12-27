@@ -1,0 +1,31 @@
+# Night Stall
+
+A to-do list. Each task you finish lights a lamp at a small ramen and oden stall by a river in Japan. When the list is done, the red curtain comes out and it opens for the night.
+
+**[Open it](https://nishida-s-08.github.io/night-stall/)**. No sign-up. Your list stays in your browser.
+
+![The stall with every lamp lit and the red curtain out, next to a finished list](ogp.jpg)
+
+## How the light works
+
+The stall is a Blender scene, and nothing is rendered live in 3D. Light adds up, so the scene was rendered once per lamp with every other lamp off: the city, two paper lanterns, the front light, two bulbs and a fluorescent tube. A fragment shader sums those pictures with a weight for each lamp, then applies the tone mapping.
+
+- Turning a lamp on is one number going from 0 to 1, and the reflections in the wet road are correct because they were rendered.
+- Bulbs come on at once, the tube flickers first, paper lanterns warm up slowly.
+- There are two sets, without and with the curtain, wiped from left to right when the stall opens.
+- Each picture is stored as `(x / max)^(1/3)` in 8-bit WebP so the dark areas survive. Wide and tall versions together are under 1 MB.
+- Steam and river ripples are noise in the same shader.
+
+No framework and no build step. `app.js` is the whole thing.
+
+## Run it
+
+```bash
+python3 -m http.server
+```
+
+## Credits
+
+Textures and night sky lighting in the Blender scene come from [Poly Haven](https://polyhaven.com) (CC0). The scene and the code were written with Claude Code.
+
+MIT

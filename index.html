@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Night Stall: a to-do list that lights up a ramen stall</title>
+<link rel="icon" href="data:,">
+<meta name="description" content="Finish a task and a lamp comes on at a food stall by the river. Finish them all and it opens for the night. Free, no sign-up, saved only in your browser.">
+<link rel="canonical" href="https://nishida-s-08.github.io/night-stall/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Night Stall">
+<meta property="og:description" content="A to-do list. Each finished task lights a lamp at a ramen stall by the river.">
+<meta property="og:url" content="https://nishida-s-08.github.io/night-stall/">
+<meta property="og:image" content="https://nishida-s-08.github.io/night-stall/ogp.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<main>
+  <section class="fuda" aria-label="To-do list">
+    <header><h1>Tonight’s prep</h1><p id="state" aria-live="polite"></p></header>
+    <ul id="list"></ul>
+    <form id="add"><label class="sr" for="in">New task</label><input id="in" maxlength="60" autocomplete="off" placeholder="Something to do"><button>Add</button></form>
+    <button id="reset" type="button" hidden>Clean up for the next night</button>
+  </section>
+</main>
+<footer><a href="https://github.com/nishida-s-08/night-stall">How it works</a></footer>
+<script src="app.js"></script>
+</body>
+</html>
