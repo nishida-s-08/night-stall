@@ -34,3 +34,5 @@ MIT
 
 - [Yokocho](https://github.com/nishida-s-08/yokocho): type your name and every shop in a back alley is named after you
 - [Seaside Local](https://github.com/nishida-s-08/seaside-local): a focus timer that is one stop on a train by the sea
+
+The hosted page counts visits with [GoatCounter](https://www.goatcounter.com/): page path, title, referring site and screen width, without cookies. Copies you host yourself are not counted.
