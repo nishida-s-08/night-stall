@@ -4,7 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Night Stall: a to-do list that lights up a ramen stall</title>
-<link rel="icon" href="data:,">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0d0c10">
 <meta name="description" content="Finish a task and a lamp comes on at a food stall by the river. Finish them all and it opens for the night. Free, no sign-up, saved only in your browser.">
 <link rel="canonical" href="https://nishida-s-08.github.io/night-stall/">
 <meta property="og:type" content="website">
@@ -27,5 +30,6 @@
 </main>
 <footer><a href="https://github.com/nishida-s-08/night-stall">How it works</a></footer>
 <script src="app.js"></script>
+<script>if ('serviceWorker' in navigator && !location.search) navigator.serviceWorker.register('sw.js').catch(() => {});</script>
 </body>
 </html>

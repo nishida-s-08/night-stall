@@ -2,9 +2,9 @@
 
 A to-do list. Each task you finish lights a lamp at a small ramen and oden stall by a river in Japan. When the list is done, the red curtain comes out and it opens for the night.
 
-**[Open it](https://nishida-s-08.github.io/night-stall/)**. No sign-up. Your list stays in your browser.
+**[Open it](https://nishida-s-08.github.io/night-stall/)**. No sign-up. Your list stays in your browser. Install it from the browser menu and it opens like an app, also without a connection.
 
-![The stall with every lamp lit and the red curtain out, next to a finished list](ogp.jpg)
+![Four tasks are ticked off one by one. Lamps come on at the stall and the red curtain slides out](stall.webp)
 
 ## How the light works
 
